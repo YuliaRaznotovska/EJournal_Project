@@ -3,20 +3,24 @@ from django.contrib.auth.decorators import login_required
 from django.contrib.auth.models import User
 from django.shortcuts import render, redirect
 from common.tools import *
-
+from common.forms import RegisterForm, LoginForm
 
 def login(request):
     if request.method == "POST":
-        username = request.POST['username']
-        password = request.POST['password']
-        user = auth.authenticate(username=username, password=password)
-        if user is not None:
-            auth.login(request, user)
-            return redirect('user_view', user_id=user.id)
+        form = LoginForm(request.POST)
+        if form.is_valid():
+            user = auth.authenticate(username=form.cleaned_data['login'], password=form.cleaned_data['password'])
+            if user is not None:
+                auth.login(request, user)
+                return redirect('user_view', user_id=user.id)
         else:
-            return render(request, 'login.html')
+            form.add_error(None, "Invalid login or password")
+        context = {'form': form}
+        return render(request, 'login.html', context)
     else:
-        return render(request, 'login.html')
+        form = LoginForm()
+        context = {'form': form}
+        return render(request, 'login.html', context)
 
 
 def logout(request):
@@ -25,17 +29,14 @@ def logout(request):
 
 def register(request):
     if request.method == "POST":
-        username = request.POST['username']
-        first_name = request.POST['first_name']
-        last_name = request.POST['last_name']
-        password = request.POST['password']
-        email = request.POST['email']
-        user = User.objects.create_user(username=username, first_name=first_name, last_name=last_name,
-                                        password=password, email=email)
-        user.save()
-        return redirect('login')
+        form = RegisterForm(request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect('login')
     else:
-        return render(request, "register.html")
+        form = RegisterForm()
+    context = {'form': form}
+    return render(request, "register.html", context)
 
 
 @login_required(login_url='login')
