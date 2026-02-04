@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Lesson</title>
+</head>
+<body>
+<form method="post">
+    {% csrf_token %}
+    {{ form }}
+    <input type="submit" value="Create">
+</form>
+<br>
+Your lessons:
+<br>
+{% for lesson in lessons %}
+<a href="/teacher/lessons/{{ lesson.id }}/">{{ lesson.lesson_name }}</a>
+<br>
+{% endfor %}
+</body>
+</html>

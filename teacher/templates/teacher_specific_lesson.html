@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% for lesson in lessons %}{{ lesson.lesson_name }}{% endfor %}</title>
+</head>
+<body>
+<br>
+<p>Lesson Name: {{ lesson.lesson_name }}</p>
+<p>Subject: {{ lesson.subject }}</p>
+<p>Date: {{ lesson.lesson_date }}</p>
+<p>Teacher: {{ lesson.teacher }}</p>
+<p>Description: {{ lesson.description }}</p>
+<p>Homework: {{ lesson.homework }}</p>
+<p>School Class: {{ lesson.school_class }}</p>
+<br>
+Check absent students:
+<form method="post">
+    {% csrf_token %}
+    {% for student in students %}
+    <p>
+        <input type="checkbox" name="absent_students" value="{{ student.id }}" {% if student in absent_students %}checked{% endif %} >{{ student.first_name }} {{ student.last_name }}
+    </p>
+    {% endfor %}
+    <input type="submit" value="Submit">
+    <button type="submit" value="Back"><a href="/teacher/lessons/">Back</a></button>
+</form>
+</body>
+</html>

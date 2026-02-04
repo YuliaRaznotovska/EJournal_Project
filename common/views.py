@@ -2,12 +2,21 @@ from django.contrib import auth
 from django.contrib.auth.decorators import login_required
 from django.contrib.auth.models import User
 from django.shortcuts import render, redirect
+from django.views import View
+
 from common.tools import *
 from common.forms import RegisterForm, LoginForm
 
-def login(request):
-    if request.method == "POST":
-        form = LoginForm(request.POST)
+
+class LoginView(View):
+    form = LoginForm
+    template_name = 'login.html'
+
+    def get(self, request):
+        return render(request, self.template_name, {'form': self.form})
+
+    def post(self, request):
+        form = self.form(request.POST)
         if form.is_valid():
             user = auth.authenticate(username=form.cleaned_data['login'], password=form.cleaned_data['password'])
             if user is not None:
@@ -15,28 +24,27 @@ def login(request):
                 return redirect('user_view', user_id=user.id)
         else:
             form.add_error(None, "Invalid login or password")
-        context = {'form': form}
-        return render(request, 'login.html', context)
-    else:
-        form = LoginForm()
-        context = {'form': form}
-        return render(request, 'login.html', context)
+        return render(request, self.template_name, {'form': form})
 
 
 def logout(request):
+    auth.logout(request)
     return redirect('login')
 
 
-def register(request):
-    if request.method == "POST":
-        form = RegisterForm(request.POST)
+class RegisterView(View):
+    form = RegisterForm
+    template_name = 'register.html'
+
+    def get(self, request):
+        return render(request, self.template_name, {'form': self.form})
+
+    def post(self, request):
+        form = self.form(request.POST)
         if form.is_valid():
             form.save()
             return redirect('login')
-    else:
-        form = RegisterForm()
-    context = {'form': form}
-    return render(request, "register.html", context)
+        return render(request, self.template_name, {'form': form})
 
 
 @login_required(login_url='login')

@@ -35,6 +35,9 @@ class Contacts(models.Model):
     phone = models.CharField(max_length=15)
     user = models.ForeignKey('auth.User', on_delete=CASCADE)
 
+    def __str__(self):
+        return f'{self.user.username}'
+
 class Lesson(models.Model):
     subject = models.ForeignKey('Subject', on_delete=CASCADE)
     lesson_date = models.DateField()
@@ -43,6 +46,9 @@ class Lesson(models.Model):
     description = models.TextField()
     homework = models.TextField()
     school_class = models.ForeignKey('SchoolClass', on_delete=CASCADE)
+
+    def __str__(self):
+        return f'{self.subject} - {self.lesson_name} {self.lesson_date}; {self.teacher} in {self.school_class}'
 
 class Files(models.Model):
     lesson = models.ForeignKey('Lesson', on_delete=CASCADE)
@@ -59,6 +65,12 @@ class StudentHomework(models.Model):
     text_data = models.TextField()
     grade = models.ForeignKey('Grades', on_delete=CASCADE)
 
+    def __str__(self):
+        return f'{self.student} {self.lesson} - {self.grade}'
+
 class LessonVisits(models.Model):
     student = models.ForeignKey('auth.User', on_delete=CASCADE)
     lesson = models.ForeignKey('Lesson', on_delete=CASCADE)
+
+    def __str__(self):
+        return f'{self.student} - {self.lesson}'
