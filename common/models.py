@@ -1,3 +1,4 @@
+from django.core.validators import MinValueValidator, MaxValueValidator
 from django.db import models
 from django.db.models import CASCADE
 
@@ -56,14 +57,28 @@ class Files(models.Model):
 
 class Grades(models.Model):
     student = models.ForeignKey('auth.User', on_delete=CASCADE, related_name='grades_as_student')
-    lesson = models.ForeignKey('Lesson', on_delete=CASCADE)
-    teacher = models.ForeignKey('auth.User', on_delete=CASCADE, related_name='grades_as_teacher')
+    lesson = models.ForeignKey('Lesson', on_delete=CASCADE, related_name='grades')
+    grade = models.PositiveSmallIntegerField(validators=[MinValueValidator(1), MaxValueValidator(12)], null=True, blank=True)
+
+    class Meta:
+        unique_together = ('student', 'lesson')
+        ordering = ['lesson', 'student']
+
+    def __str__(self):
+        return f'{self.student} {self.lesson} - {self.grade}'
 
 class StudentHomework(models.Model):
     student = models.ForeignKey('auth.User', on_delete=CASCADE)
     lesson = models.ForeignKey('Lesson', on_delete=CASCADE)
     text_data = models.TextField()
-    grade = models.ForeignKey('Grades', on_delete=CASCADE)
+    grade = models.PositiveSmallIntegerField(
+        validators=[MinValueValidator(1), MaxValueValidator(12)],
+        null=True, blank=True
+    )
+
+    class Meta:
+        unique_together = ('student', 'lesson')
+        ordering = ['lesson', 'student']
 
     def __str__(self):
         return f'{self.student} {self.lesson} - {self.grade}'

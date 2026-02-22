@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ lesson.lesson_name }}</title>
+</head>
+<body>
+<br>
+<p>Lesson Name: {{ lesson.lesson_name }}</p>
+<p>Subject: {{ lesson.subject }}</p>
+<p>Date: {{ lesson.lesson_date }}</p>
+<p>Teacher: {{ lesson.teacher }}</p>
+<p>Description: {{ lesson.description }}</p>
+<p>Homework: {{ lesson.homework }}</p>
+<p>School Class: {{ lesson.school_class }}</p>
+<br>
+Grade {{ student.fist_name }} {{ student.last_name }}'s homework below:
+{% if student_homework.text_data %}
+    {{ student_homework.text_data }}
+    <form method="post">
+        {% csrf_token %}
+        <p>
+             <input type="number" name="grade" min="1" max="12" value="{{ student_homework.grade}}">
+        </p>
+        <input type="submit" value="Submit">
+    </form>
+{% else %}
+    <p>No homework submitted yet.</p>
+{% endif %}
+The grade: {{ student_homework.grade }}
+</body>
+</html>

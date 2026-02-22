@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% for lesson in lessons %}{{ lesson.lesson_name }}{% endfor %}</title>
+</head>
+<body>
+<br>
+<p>Lesson Name: {{ lesson.lesson_name }}</p>
+<p>Subject: {{ lesson.subject }}</p>
+<p>Date: {{ lesson.lesson_date }}</p>
+<p>Teacher: {{ lesson.teacher }}</p>
+<br>
+Absent students:
+<form method="get">
+    {% csrf_token %}
+    {% for student in students %}
+    <p>
+        {% if student in absent_students %}
+        {{ student.first_name }} {{ student.last_name }}
+        {% endif %}
+    </p>
+    {% endfor %}
+    <button type="submit" value="Back"><a href="/teacher/lessons/">Back</a></button>
+</form>
+</body>
+</html>

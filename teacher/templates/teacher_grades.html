@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ lesson.lesson_name }}</title>
+</head>
+<body>
+<br>
+<p>Lesson Name: {{ lesson.lesson_name }}</p>
+<p>Subject: {{ lesson.subject }}</p>
+<p>Date: {{ lesson.lesson_date }}</p>
+<p>Teacher: {{ lesson.teacher }}</p>
+<p>Description: {{ lesson.description }}</p>
+<p>Homework: {{ lesson.homework }}</p>
+<p>School Class: {{ lesson.school_class }}</p>
+<br>
+Grade students:
+<form method="post">
+    {% csrf_token %}
+    {% for student in students %}
+    <p>
+        {{ student.first_name }} {{ student.last_name }}
+        {% for grade in grades %}
+        {% if grade.student == student %}
+        ({{ grade.grade }})
+        {% endif %}
+        {% endfor %}
+         <input type="number" name="student_{{ student.id }}" min="1" max="12" value="{{ student.current_grade }}" {% if student in absent_students %}disabled{% endif %}>
+    </p>
+    {% endfor %}
+    <input type="submit" value="Submit">
+    <button type="submit" value="Back"><a href="/teacher/lessons/{{ lesson.id }}/">Back</a></button>
+</form>
+</body>
+</html>

@@ -1,0 +1,1524 @@
+[
+  {
+    "model": "admin.logentry",
+    "pk": 1,
+    "fields": {
+      "action_time": "2026-02-02T00:34:56.957Z",
+      "user": 2,
+      "content_type": 2,
+      "object_id": "1",
+      "object_repr": "Student",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 2,
+    "fields": {
+      "action_time": "2026-02-02T00:35:02.058Z",
+      "user": 2,
+      "content_type": 2,
+      "object_id": "2",
+      "object_repr": "Parent",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 3,
+    "fields": {
+      "action_time": "2026-02-02T00:35:07.740Z",
+      "user": 2,
+      "content_type": 2,
+      "object_id": "3",
+      "object_repr": "Teacher",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 4,
+    "fields": {
+      "action_time": "2026-02-02T00:35:27.716Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "1",
+      "object_repr": "michail",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 5,
+    "fields": {
+      "action_time": "2026-02-02T00:44:07.828Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "3",
+      "object_repr": "irina",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 6,
+    "fields": {
+      "action_time": "2026-02-02T00:44:15.112Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "5",
+      "object_repr": "alina_anatol",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 7,
+    "fields": {
+      "action_time": "2026-02-02T00:44:22.168Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "4",
+      "object_repr": "tatyana_teacher",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 8,
+    "fields": {
+      "action_time": "2026-02-02T20:51:32.985Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "7",
+      "object_repr": "leo",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 9,
+    "fields": {
+      "action_time": "2026-02-02T20:54:37.370Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "8",
+      "object_repr": "mat",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 10,
+    "fields": {
+      "action_time": "2026-02-02T21:54:12.506Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "8",
+      "object_repr": "mat",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 11,
+    "fields": {
+      "action_time": "2026-02-02T21:54:22.210Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "7",
+      "object_repr": "leo",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 12,
+    "fields": {
+      "action_time": "2026-02-02T21:55:29.179Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "9",
+      "object_repr": "leo",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 13,
+    "fields": {
+      "action_time": "2026-02-02T22:06:41.961Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "10",
+      "object_repr": "matt",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 14,
+    "fields": {
+      "action_time": "2026-02-02T22:06:51.431Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "9",
+      "object_repr": "leo",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 15,
+    "fields": {
+      "action_time": "2026-02-02T22:39:32.382Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "11",
+      "object_repr": "leo",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 16,
+    "fields": {
+      "action_time": "2026-02-03T21:36:43.888Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "12",
+      "object_repr": "peter",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 17,
+    "fields": {
+      "action_time": "2026-02-03T21:49:43.184Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "13",
+      "object_repr": "nelly",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 18,
+    "fields": {
+      "action_time": "2026-02-03T23:24:09.542Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "14",
+      "object_repr": "albus",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 19,
+    "fields": {
+      "action_time": "2026-02-03T23:25:50.255Z",
+      "user": 2,
+      "content_type": 15,
+      "object_id": "1",
+      "object_repr": "English",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 20,
+    "fields": {
+      "action_time": "2026-02-03T23:26:01.776Z",
+      "user": 2,
+      "content_type": 15,
+      "object_id": "2",
+      "object_repr": "Maths",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 21,
+    "fields": {
+      "action_time": "2026-02-03T23:26:07.464Z",
+      "user": 2,
+      "content_type": 15,
+      "object_id": "3",
+      "object_repr": "Art",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 22,
+    "fields": {
+      "action_time": "2026-02-03T23:26:14.287Z",
+      "user": 2,
+      "content_type": 15,
+      "object_id": "4",
+      "object_repr": "PE",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 23,
+    "fields": {
+      "action_time": "2026-02-03T23:27:18.667Z",
+      "user": 2,
+      "content_type": 12,
+      "object_id": "1",
+      "object_repr": "A class 2020",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 24,
+    "fields": {
+      "action_time": "2026-02-03T23:27:31.579Z",
+      "user": 2,
+      "content_type": 12,
+      "object_id": "2",
+      "object_repr": "B class 2020",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 25,
+    "fields": {
+      "action_time": "2026-02-03T23:59:03.067Z",
+      "user": 2,
+      "content_type": 10,
+      "object_id": "1",
+      "object_repr": "English - Harry Potter reading class 2026-02-18; admin in A class 2020",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 26,
+    "fields": {
+      "action_time": "2026-02-04T00:02:44.697Z",
+      "user": 2,
+      "content_type": 10,
+      "object_id": "2",
+      "object_repr": "English - Harry Potter reading class 2026-02-18; albus in A class 2020",
+      "action_flag": 3,
+      "change_message": ""
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 27,
+    "fields": {
+      "action_time": "2026-02-04T02:17:15.289Z",
+      "user": 2,
+      "content_type": 13,
+      "object_id": "1",
+      "object_repr": "matt A --> 2020",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 28,
+    "fields": {
+      "action_time": "2026-02-04T02:17:29.266Z",
+      "user": 2,
+      "content_type": 13,
+      "object_id": "2",
+      "object_repr": "michail A --> 2020",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 29,
+    "fields": {
+      "action_time": "2026-02-04T02:20:23.695Z",
+      "user": 2,
+      "content_type": 13,
+      "object_id": "3",
+      "object_repr": "leo A --> 2020",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 30,
+    "fields": {
+      "action_time": "2026-02-21T21:29:21.353Z",
+      "user": 2,
+      "content_type": 4,
+      "object_id": "15",
+      "object_repr": "jake",
+      "action_flag": 2,
+      "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+    }
+  },
+  {
+    "model": "admin.logentry",
+    "pk": 31,
+    "fields": {
+      "action_time": "2026-02-21T21:30:18.402Z",
+      "user": 2,
+      "content_type": 13,
+      "object_id": "4",
+      "object_repr": "jake A --> 2020",
+      "action_flag": 1,
+      "change_message": "[{\"added\": {}}]"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 1,
+    "fields": {
+      "name": "Can add log entry",
+      "content_type": 1,
+      "codename": "add_logentry"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 2,
+    "fields": {
+      "name": "Can change log entry",
+      "content_type": 1,
+      "codename": "change_logentry"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 3,
+    "fields": {
+      "name": "Can delete log entry",
+      "content_type": 1,
+      "codename": "delete_logentry"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 4,
+    "fields": {
+      "name": "Can view log entry",
+      "content_type": 1,
+      "codename": "view_logentry"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 5,
+    "fields": {
+      "name": "Can add permission",
+      "content_type": 3,
+      "codename": "add_permission"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 6,
+    "fields": {
+      "name": "Can change permission",
+      "content_type": 3,
+      "codename": "change_permission"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 7,
+    "fields": {
+      "name": "Can delete permission",
+      "content_type": 3,
+      "codename": "delete_permission"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 8,
+    "fields": {
+      "name": "Can view permission",
+      "content_type": 3,
+      "codename": "view_permission"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 9,
+    "fields": {
+      "name": "Can add group",
+      "content_type": 2,
+      "codename": "add_group"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 10,
+    "fields": {
+      "name": "Can change group",
+      "content_type": 2,
+      "codename": "change_group"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 11,
+    "fields": {
+      "name": "Can delete group",
+      "content_type": 2,
+      "codename": "delete_group"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 12,
+    "fields": {
+      "name": "Can view group",
+      "content_type": 2,
+      "codename": "view_group"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 13,
+    "fields": {
+      "name": "Can add user",
+      "content_type": 4,
+      "codename": "add_user"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 14,
+    "fields": {
+      "name": "Can change user",
+      "content_type": 4,
+      "codename": "change_user"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 15,
+    "fields": {
+      "name": "Can delete user",
+      "content_type": 4,
+      "codename": "delete_user"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 16,
+    "fields": {
+      "name": "Can view user",
+      "content_type": 4,
+      "codename": "view_user"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 17,
+    "fields": {
+      "name": "Can add content type",
+      "content_type": 5,
+      "codename": "add_contenttype"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 18,
+    "fields": {
+      "name": "Can change content type",
+      "content_type": 5,
+      "codename": "change_contenttype"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 19,
+    "fields": {
+      "name": "Can delete content type",
+      "content_type": 5,
+      "codename": "delete_contenttype"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 20,
+    "fields": {
+      "name": "Can view content type",
+      "content_type": 5,
+      "codename": "view_contenttype"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 21,
+    "fields": {
+      "name": "Can add session",
+      "content_type": 6,
+      "codename": "add_session"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 22,
+    "fields": {
+      "name": "Can change session",
+      "content_type": 6,
+      "codename": "change_session"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 23,
+    "fields": {
+      "name": "Can delete session",
+      "content_type": 6,
+      "codename": "delete_session"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 24,
+    "fields": {
+      "name": "Can view session",
+      "content_type": 6,
+      "codename": "view_session"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 25,
+    "fields": {
+      "name": "Can add school class",
+      "content_type": 12,
+      "codename": "add_schoolclass"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 26,
+    "fields": {
+      "name": "Can change school class",
+      "content_type": 12,
+      "codename": "change_schoolclass"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 27,
+    "fields": {
+      "name": "Can delete school class",
+      "content_type": 12,
+      "codename": "delete_schoolclass"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 28,
+    "fields": {
+      "name": "Can view school class",
+      "content_type": 12,
+      "codename": "view_schoolclass"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 29,
+    "fields": {
+      "name": "Can add subject",
+      "content_type": 15,
+      "codename": "add_subject"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 30,
+    "fields": {
+      "name": "Can change subject",
+      "content_type": 15,
+      "codename": "change_subject"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 31,
+    "fields": {
+      "name": "Can delete subject",
+      "content_type": 15,
+      "codename": "delete_subject"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 32,
+    "fields": {
+      "name": "Can view subject",
+      "content_type": 15,
+      "codename": "view_subject"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 33,
+    "fields": {
+      "name": "Can add contacts",
+      "content_type": 7,
+      "codename": "add_contacts"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 34,
+    "fields": {
+      "name": "Can change contacts",
+      "content_type": 7,
+      "codename": "change_contacts"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 35,
+    "fields": {
+      "name": "Can delete contacts",
+      "content_type": 7,
+      "codename": "delete_contacts"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 36,
+    "fields": {
+      "name": "Can view contacts",
+      "content_type": 7,
+      "codename": "view_contacts"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 37,
+    "fields": {
+      "name": "Can add lesson",
+      "content_type": 10,
+      "codename": "add_lesson"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 38,
+    "fields": {
+      "name": "Can change lesson",
+      "content_type": 10,
+      "codename": "change_lesson"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 39,
+    "fields": {
+      "name": "Can delete lesson",
+      "content_type": 10,
+      "codename": "delete_lesson"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 40,
+    "fields": {
+      "name": "Can view lesson",
+      "content_type": 10,
+      "codename": "view_lesson"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 41,
+    "fields": {
+      "name": "Can add grades",
+      "content_type": 9,
+      "codename": "add_grades"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 42,
+    "fields": {
+      "name": "Can change grades",
+      "content_type": 9,
+      "codename": "change_grades"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 43,
+    "fields": {
+      "name": "Can delete grades",
+      "content_type": 9,
+      "codename": "delete_grades"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 44,
+    "fields": {
+      "name": "Can view grades",
+      "content_type": 9,
+      "codename": "view_grades"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 45,
+    "fields": {
+      "name": "Can add files",
+      "content_type": 8,
+      "codename": "add_files"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 46,
+    "fields": {
+      "name": "Can change files",
+      "content_type": 8,
+      "codename": "change_files"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 47,
+    "fields": {
+      "name": "Can delete files",
+      "content_type": 8,
+      "codename": "delete_files"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 48,
+    "fields": {
+      "name": "Can view files",
+      "content_type": 8,
+      "codename": "view_files"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 49,
+    "fields": {
+      "name": "Can add lesson visits",
+      "content_type": 11,
+      "codename": "add_lessonvisits"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 50,
+    "fields": {
+      "name": "Can change lesson visits",
+      "content_type": 11,
+      "codename": "change_lessonvisits"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 51,
+    "fields": {
+      "name": "Can delete lesson visits",
+      "content_type": 11,
+      "codename": "delete_lessonvisits"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 52,
+    "fields": {
+      "name": "Can view lesson visits",
+      "content_type": 11,
+      "codename": "view_lessonvisits"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 53,
+    "fields": {
+      "name": "Can add student class",
+      "content_type": 13,
+      "codename": "add_studentclass"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 54,
+    "fields": {
+      "name": "Can change student class",
+      "content_type": 13,
+      "codename": "change_studentclass"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 55,
+    "fields": {
+      "name": "Can delete student class",
+      "content_type": 13,
+      "codename": "delete_studentclass"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 56,
+    "fields": {
+      "name": "Can view student class",
+      "content_type": 13,
+      "codename": "view_studentclass"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 57,
+    "fields": {
+      "name": "Can add student homework",
+      "content_type": 14,
+      "codename": "add_studenthomework"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 58,
+    "fields": {
+      "name": "Can change student homework",
+      "content_type": 14,
+      "codename": "change_studenthomework"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 59,
+    "fields": {
+      "name": "Can delete student homework",
+      "content_type": 14,
+      "codename": "delete_studenthomework"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 60,
+    "fields": {
+      "name": "Can view student homework",
+      "content_type": 14,
+      "codename": "view_studenthomework"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 61,
+    "fields": {
+      "name": "Can add parents",
+      "content_type": 16,
+      "codename": "add_parents"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 62,
+    "fields": {
+      "name": "Can change parents",
+      "content_type": 16,
+      "codename": "change_parents"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 63,
+    "fields": {
+      "name": "Can delete parents",
+      "content_type": 16,
+      "codename": "delete_parents"
+    }
+  },
+  {
+    "model": "auth.permission",
+    "pk": 64,
+    "fields": {
+      "name": "Can view parents",
+      "content_type": 16,
+      "codename": "view_parents"
+    }
+  },
+  {
+    "model": "auth.group",
+    "pk": 1,
+    "fields": {
+      "name": "Student",
+      "permissions": []
+    }
+  },
+  {
+    "model": "auth.group",
+    "pk": 2,
+    "fields": {
+      "name": "Parent",
+      "permissions": []
+    }
+  },
+  {
+    "model": "auth.group",
+    "pk": 3,
+    "fields": {
+      "name": "Teacher",
+      "permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$iY1kImDibpDlGX24wRb47O$yyY38ES3gw983g+o2/oeY2fgfnFa2mlhgRCaUcz6+Us=",
+      "last_login": "2026-02-02T20:01:36.000Z",
+      "is_superuser": false,
+      "username": "michail",
+      "first_name": "Michail",
+      "last_name": "Olsen",
+      "email": "maichail_olsen@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-01T22:07:47Z",
+      "groups": [
+        1
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 2,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$aKfy7m54i05lQO97iY6VoQ$lq4HRWmBMB10VxgrzB5Kk2gHXXtw2c74aAj26ZeKTFg=",
+      "last_login": "2026-02-21T21:28:53.653Z",
+      "is_superuser": true,
+      "username": "admin",
+      "first_name": "",
+      "last_name": "",
+      "email": "admin@example.com",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2026-02-02T00:11:51.122Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 3,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$cc2MGorfDo5zBKImkB1TTA$w6deOXIbSk0F3NLrOyShYCLzKMpq/oeve1SbhBNlX8Y=",
+      "last_login": "2026-02-02T01:29:29.416Z",
+      "is_superuser": false,
+      "username": "irina",
+      "first_name": "Irina",
+      "last_name": "Lovin",
+      "email": "irina_lovin@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-02T00:41:34Z",
+      "groups": [
+        1
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 4,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$6KrknVLGK5vgPpsA4A15ZR$0G0SlKdZA3tKi8ztuJw56CPdNwEu+2F2FmBQ6wuSTds=",
+      "last_login": "2026-02-02T20:03:17.310Z",
+      "is_superuser": false,
+      "username": "tatyana_teacher",
+      "first_name": "Tatyana",
+      "last_name": "Trevi",
+      "email": "trevi_tatyana@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-02T00:42:33Z",
+      "groups": [
+        3
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 5,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$xtvkveFRXVXxk0hgsxsJwu$GoYT4NpQgY2bHCxnr9HcLOLqooXLJvbCITDbVnCSLwI=",
+      "last_login": "2026-02-02T01:49:38.981Z",
+      "is_superuser": false,
+      "username": "alina_anatol",
+      "first_name": "Alina",
+      "last_name": "Berkosh",
+      "email": "berkoch_alins@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-02T00:43:21Z",
+      "groups": [
+        2
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 6,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$vhRwIpdSi1TjOyfzQgppje$I8KdTSTPWNMOSVArCikTkrFYOTf3p5WkzXQWx4jtyvA=",
+      "last_login": "2026-02-02T01:49:52.380Z",
+      "is_superuser": false,
+      "username": "anonym",
+      "first_name": "Anonym",
+      "last_name": "Anonymus",
+      "email": "anonym@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-02T01:09:13.505Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 10,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$ruw1JETTXCaFNuZYTN9F1n$6DVX++jl2ziQF7VUU9EuqVMIh6XJaeOX1zR0JBwzoIk=",
+      "last_login": "2026-02-02T22:07:17.036Z",
+      "is_superuser": false,
+      "username": "matt",
+      "first_name": "Matt",
+      "last_name": "Michaels",
+      "email": "mat_mich@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-02T22:05:06Z",
+      "groups": [
+        1
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 11,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$eZXpkyobYwcZaIn7lwe9YX$7x4HMipGmzYsLsL7WmnK3pYANPKema9KgLB7eRMZWY0=",
+      "last_login": "2026-02-02T23:34:04.453Z",
+      "is_superuser": false,
+      "username": "leo",
+      "first_name": "Leo",
+      "last_name": "DiCaprio",
+      "email": "leo_di@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-02T22:38:33Z",
+      "groups": [
+        1
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 12,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$SOFetjTuaKVjdKckHTMLkF$Y4qUaUxqJTVrEYpDhNTQ5PuSRgMkd2T6e+EuNRFBPag=",
+      "last_login": "2026-02-03T21:37:19.377Z",
+      "is_superuser": false,
+      "username": "peter",
+      "first_name": "Peter",
+      "last_name": "Lewitz",
+      "email": "lewitz_peter@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-03T21:35:58Z",
+      "groups": [
+        3
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 13,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$f3mZqNnnbXCEs4dkjlHY9A$+OPJCE852nKrLzwf76JQk02LKDuYMv36hZ+0s0H/uZo=",
+      "last_login": "2026-02-03T21:50:01.193Z",
+      "is_superuser": false,
+      "username": "nelly",
+      "first_name": "Nelly",
+      "last_name": "Furtado",
+      "email": "fur_nel@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-03T21:48:56Z",
+      "groups": [
+        2
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 14,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$k87SbBgw8qHSAR9uH8eoG3$A2ITbRibIE41u87fVQD7PF8uM+82Q8tZjsres5WOMB4=",
+      "last_login": "2026-02-21T18:06:08.532Z",
+      "is_superuser": false,
+      "username": "albus",
+      "first_name": "Albus",
+      "last_name": "Dumbledore",
+      "email": "dum_alb@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-03T23:23:25Z",
+      "groups": [
+        3
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 15,
+    "fields": {
+      "password": "pbkdf2_sha256$1200000$l4FlCXuzrl9w7I63VwW0E9$Q94LKuAQz7dxSVOBkcmxWgO05l1Hcy2wqbqDjbwitpI=",
+      "last_login": "2026-02-21T21:31:00.285Z",
+      "is_superuser": false,
+      "username": "jake",
+      "first_name": "Jake",
+      "last_name": "Jacobs",
+      "email": "jake@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-21T21:28:17Z",
+      "groups": [
+        1
+      ],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 1,
+    "fields": {
+      "app_label": "admin",
+      "model": "logentry"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 2,
+    "fields": {
+      "app_label": "auth",
+      "model": "group"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 3,
+    "fields": {
+      "app_label": "auth",
+      "model": "permission"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 4,
+    "fields": {
+      "app_label": "auth",
+      "model": "user"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 5,
+    "fields": {
+      "app_label": "contenttypes",
+      "model": "contenttype"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 6,
+    "fields": {
+      "app_label": "sessions",
+      "model": "session"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 7,
+    "fields": {
+      "app_label": "common",
+      "model": "contacts"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 8,
+    "fields": {
+      "app_label": "common",
+      "model": "files"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 9,
+    "fields": {
+      "app_label": "common",
+      "model": "grades"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 10,
+    "fields": {
+      "app_label": "common",
+      "model": "lesson"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 11,
+    "fields": {
+      "app_label": "common",
+      "model": "lessonvisits"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 12,
+    "fields": {
+      "app_label": "common",
+      "model": "schoolclass"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 13,
+    "fields": {
+      "app_label": "common",
+      "model": "studentclass"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 14,
+    "fields": {
+      "app_label": "common",
+      "model": "studenthomework"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 15,
+    "fields": {
+      "app_label": "common",
+      "model": "subject"
+    }
+  },
+  {
+    "model": "contenttypes.contenttype",
+    "pk": 16,
+    "fields": {
+      "app_label": "parents",
+      "model": "parents"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "h3wyyan8p5sa0kl9aj6c05tv0c847xhn",
+    "fields": {
+      "session_data": "e30:1vmgIM:TXxe4W3y4UNOtphZO4RdsHiGIcbl_-XyueZkwlwXq6A",
+      "expire_date": "2026-02-15T22:51:54.193Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "l4wzhsdul6kyrz69ms7x93llm8mhfqq0",
+    "fields": {
+      "session_data": ".eJxVjMsOwiAQAP9lz4bAtrx69O43EFi2UjWQlPZk_HfTpAe9zkzmDSHuWwl75zUsGSZQGi6_MEV6cj1MfsR6b4Ja3dYliSMRp-3i1jK_rmf7NyixF5jAkTXOq-QxDYrJo7OkkXCULGcjHSFHawdiO2fHmnVGrZXhEZN0g8_w-QL4mTe6:1vtuZ2:wDtDQky5Cyguz7meZqVIN3rCaDdeLttxWrMQcF1wXXg",
+      "expire_date": "2026-03-07T21:31:00.331Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "twx6oaqk452ebajzexbyh8j39cddcnv4",
+    "fields": {
+      "session_data": ".eJxVjMsKwjAQAP9lzxLytunRe7-hbLIbU5UEmvYk_rsUetDrzDBvmHHfyrx3XueFYARl4fILI6Yn18PQA-u9idTqti5RHIk4bRdTI37dzvZvULAXGMFpiQkxXi0FsskbLx0bj5py4BwGxWRYarJstLecaXDGow8yaKKsJHy-HEU4Zg:1vnfNz:IuNJ0i8wWplMNtcKPyhZlsoPGlvUPdia3yqQYz1ICVg",
+      "expire_date": "2026-02-18T16:05:47.341Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "uf7rvfd5zowjfrvxt7xjsmnlhmw5q9ey",
+    "fields": {
+      "session_data": ".eJxVjM0KwjAQBt9lzxJCk6Zsj959hrK7-WKrkkJ_TuK7S6EHvc4M86ZB9m0c9hXLMGXqqaHLL1OxJ-oh8kPqfXY2122Z1B2JO-3qbnPG63q2f4NR1pF6Aqz1RdoYi4-aEuBDEljHwuIRBF00aC4FKQafwKzGqbAEY9WGPl8Wwzle:1vmj8e:xaNvzpzQF1Jr5v0yT8ZstPFxdJFkNj3C17VtAJ12btE",
+      "expire_date": "2026-02-16T01:54:04.679Z"
+    }
+  },
+  {
+    "model": "sessions.session",
+    "pk": "w7vcr6chsuvgwnropk83gr10swcz1dy9",
+    "fields": {
+      "session_data": "e30:1vmg9K:V85JqVIIMDxc_tPguDnOFVuANoIRcd9jzWwqluu3rOI",
+      "expire_date": "2026-02-15T22:42:34.110Z"
+    }
+  },
+  {
+    "model": "common.subject",
+    "pk": 1,
+    "fields": {
+      "name": "English"
+    }
+  },
+  {
+    "model": "common.subject",
+    "pk": 2,
+    "fields": {
+      "name": "Maths"
+    }
+  },
+  {
+    "model": "common.subject",
+    "pk": 3,
+    "fields": {
+      "name": "Art"
+    }
+  },
+  {
+    "model": "common.subject",
+    "pk": 4,
+    "fields": {
+      "name": "PE"
+    }
+  },
+  {
+    "model": "common.schoolclass",
+    "pk": 1,
+    "fields": {
+      "start_year": 2020,
+      "letter": "A"
+    }
+  },
+  {
+    "model": "common.schoolclass",
+    "pk": 2,
+    "fields": {
+      "start_year": 2020,
+      "letter": "B"
+    }
+  },
+  {
+    "model": "common.studentclass",
+    "pk": 1,
+    "fields": {
+      "student": 10,
+      "school_class": 1
+    }
+  },
+  {
+    "model": "common.studentclass",
+    "pk": 2,
+    "fields": {
+      "student": 1,
+      "school_class": 1
+    }
+  },
+  {
+    "model": "common.studentclass",
+    "pk": 3,
+    "fields": {
+      "student": 11,
+      "school_class": 1
+    }
+  },
+  {
+    "model": "common.studentclass",
+    "pk": 4,
+    "fields": {
+      "student": 15,
+      "school_class": 1
+    }
+  },
+  {
+    "model": "common.lesson",
+    "pk": 3,
+    "fields": {
+      "subject": 1,
+      "lesson_date": "2026-02-18",
+      "teacher": 14,
+      "lesson_name": "Harry Potter reading class",
+      "description": "Today we read and discuss an interesting part of Harry Potter.\r\nStudents practice reading skills, learn new vocabulary, and improve pronunciation.\r\nWe talk about the characters, the setting, and the main ideas of the text.\r\nStudents answer questions, share opinions, and work with key words from the story.",
+      "homework": "Read the given part of Harry Potter again at home.\r\nWrite 5Ц7 new words from the text and their meanings.\r\nAnswer the questions about the story in full sentences.\r\nBe ready to retell the text in your own words (5Ц6 sentences).",
+      "school_class": 1
+    }
+  },
+  {
+    "model": "common.grades",
+    "pk": 1,
+    "fields": {
+      "student": 10,
+      "lesson": 3,
+      "grade": 1
+    }
+  },
+  {
+    "model": "common.grades",
+    "pk": 2,
+    "fields": {
+      "student": 1,
+      "lesson": 3,
+      "grade": 5
+    }
+  },
+  {
+    "model": "common.lessonvisits",
+    "pk": 8,
+    "fields": {
+      "student": 11,
+      "lesson": 3
+    }
+  }
+]

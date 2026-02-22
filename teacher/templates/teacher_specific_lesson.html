@@ -24,6 +24,8 @@ Check absent students:
     {% endfor %}
     <input type="submit" value="Submit">
     <button type="submit" value="Back"><a href="/teacher/lessons/">Back</a></button>
+    <button type="submit" value="Next"><a href="/teacher/lessons/{{ lesson.id }}/absence/">Absent Students</a></button>
+    <button type="submit" value="Next"><a href="/teacher/lessons/{{ lesson.id }}/grade/">Students Grades</a></button>
 </form>
 </body>
 </html>
